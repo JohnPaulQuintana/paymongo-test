@@ -2,7 +2,7 @@ const express = require("express");
 const router = express.Router();
 
 const { createCheckoutSession } = require("../services/paymongo.service");
-const db = require("../db/fakeDb");
+const db = require("../db/fakeDB");
 
 // ✅ CREATE CHECKOUT
 router.post("/checkout", async (req, res) => {

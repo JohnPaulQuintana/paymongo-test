@@ -3,7 +3,7 @@ const express = require("express");
 const cors = require("cors");
 
 const paymentRoutes = require("./routes/payment.routes");
-const db = require("./db/fakeDb");
+const db = require("./db/fakeDB");
 
 const app = express();
 
