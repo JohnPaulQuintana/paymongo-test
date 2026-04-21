@@ -1,11 +1,9 @@
 # =========================
-# ENV FILES (IMPORTANT)
+# ENV FILES (CRITICAL SECURITY)
 # =========================
 .env
-.env.local
-.env.development
-.env.production
-.env.test
+.env.*
+!.env.example
 
 # =========================
 # NODE DEPENDENCIES
@@ -13,13 +11,14 @@
 node_modules/
 
 # =========================
-# LOGS
+# LOG FILES
 # =========================
 logs
 *.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+pnpm-debug.log*
 
 # =========================
 # BUILD OUTPUT
@@ -40,7 +39,17 @@ Thumbs.db
 .idea/
 
 # =========================
-# OPTIONAL: LOCAL DEV FILES
+# TEST / COVERAGE
 # =========================
 coverage/
+
+# =========================
+# TYPESCRIPT CACHE
+# =========================
 *.tsbuildinfo
+
+# =========================
+# OPTIONAL LOCAL FILES
+# =========================
+tmp/
+temp/
